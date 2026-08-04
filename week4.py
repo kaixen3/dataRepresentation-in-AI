@@ -70,6 +70,6 @@
 #print(maze)
 #print(maze["B"])
 
-students = [{"name": "Marco", "score":88},{"name": "Diane", "score":90}]
-for s in students:
-    print(s["name"], "scored", s["score"])
+#students = [{"name": "Marco", "score":88},{"name": "Diane", "score":90}]
+#for s in students:
+#   print(s["name"], "scored", s["score"])
