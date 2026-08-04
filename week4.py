@@ -16,8 +16,8 @@
 #print(robot_status{"locations"})
 
 #states, specific storage of the system one at the time
-# rules, condition to determine whelter an action is allowed or not
-# action, operation change the arrent state
+#rules, condition to determine whelter an action is allowed or not
+#action, operation change the arrent state
 
 #state = "off " #states
 
